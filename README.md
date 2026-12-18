@@ -22,6 +22,4 @@ In particular, the traces do not directly include:
 - a complete interference matrix across all users and links,
 - or the full space-ground coupling structure needed by the joint scheduler.
 
-This is an important limitation because JSRTO solves a **joint scheduling and offloading problem**, which requires richer interaction information than a single serving-link trace alone.
-
 ---
